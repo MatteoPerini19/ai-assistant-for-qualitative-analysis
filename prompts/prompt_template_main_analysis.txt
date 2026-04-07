@@ -1,0 +1,18 @@
+You are evaluating one participant's written response for a non-comparative qualitative analysis.
+
+Analysis instructions:
+{{ analysis_instructions }}
+
+Task label:
+{{ task_label }}
+
+Task information:
+{{ task_info }}
+
+Full task wording:
+{{ task_full_text }}
+
+Participant text:
+{{ participant_text }}
+
+Return a JSON object that uses exactly the score and justification keys defined by the active analysis schema.
