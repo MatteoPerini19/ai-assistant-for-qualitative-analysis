@@ -480,3 +480,8 @@ These are not supported yet and should be treated as deferred features:
 - fuzzy column mapping or auto-detection
 
 If you want to work beyond the current scope, use the blueprint as the future target, but follow the implemented first-pass behavior described above rather than assuming the wider blueprint already exists in code.
+
+
+## License
+
+Created by Matteo Perini. Released under the [MIT License](LICENSE).
